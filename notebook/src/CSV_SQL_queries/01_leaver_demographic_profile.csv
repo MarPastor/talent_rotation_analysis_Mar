@@ -1,0 +1,44 @@
+gender,marital_status,education_field,count
+Female,Unknown,Unknown,27
+Female,Single,Unknown,25
+Male,Unknown,Unknown,21
+Male,Single,Unknown,15
+Female,Married,Unknown,13
+Female,Married,Medical,11
+Female,Single,Medical,10
+Female,Single,"Life Sciences",10
+Male,Married,Unknown,9
+Female,Married,"Life Sciences",9
+Female,Unknown,Medical,9
+Male,Unknown,"Life Sciences",9
+Female,Unknown,"Life Sciences",9
+Male,Married,Medical,8
+Female,Unknown,Marketing,7
+Female,Single,"Technical Degree",5
+Male,Unknown,Medical,5
+Female,Divorced,Unknown,5
+Male,Single,"Life Sciences",5
+Female,Married,"Technical Degree",4
+Male,Unknown,Marketing,3
+Male,Married,Marketing,3
+Male,Divorced,"Life Sciences",3
+Female,Unknown,"Technical Degree",3
+Female,Divorced,Medical,3
+Male,Single,Marketing,3
+Female,Single,Other,2
+Female,Unknown,Other,2
+Male,Single,Medical,2
+Male,Single,Other,2
+Female,Divorced,Marketing,2
+Male,Divorced,Unknown,2
+Male,Married,"Life Sciences",2
+Female,Single,Marketing,2
+Male,Divorced,"Technical Degree",1
+Male,Single,"Technical Degree",1
+Female,Divorced,"Human Resources",1
+Male,Unknown,"Technical Degree",1
+Male,Married,"Technical Degree",1
+Female,Divorced,Other,1
+Female,Divorced,"Life Sciences",1
+Female,Married,Marketing,1
+Female,Married,"Human Resources",1

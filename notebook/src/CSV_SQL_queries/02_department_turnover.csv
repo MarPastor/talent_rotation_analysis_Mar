@@ -1,0 +1,16 @@
+department,job_role,count
+Unknown," Sales Executive ",53
+Unknown," Laboratory Technician ",46
+Unknown," Research Scientist ",45
+Unknown," Sales Representative ",30
+" Research & Development "," Laboratory Technician ",20
+" Sales "," Sales Executive ",12
+Unknown," Healthcare Representative ",10
+Unknown," Manufacturing Director ",10
+Unknown," Human Resources ",10
+" Research & Development "," Research Scientist ",7
+Unknown," Manager ",6
+" Sales "," Sales Representative ",4
+" Human Resources "," Human Resources ",3
+Unknown," Research Director ",2
+" Research & Development "," Healthcare Representative ",1
