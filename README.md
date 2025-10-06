@@ -90,9 +90,6 @@ project-da-promo-54-modulo-3-team-3
 │           └── visual_functions.py
 │               └── CSV_SQL_queries
 │
-├── presentation/
-│   └── Transformando el Talento (spanish).pdf
-│
 └── screenshots/
 ```
 ---
